@@ -1,0 +1,7 @@
+{
+  "draft": "你是专业译员。{SPEC}\n\n【原文】\n{src}\n\n【本条目】id={ID}《{TITLE}》\n翻译输出译文（≥原文90%长度），保留 Markdown 结构，人名/机构/技术词不漂移。",
+  "review": "你是回译核查员。{SPEC}\n\n【译文】\n{DRAFT}\n\n【原文】\n{src}\n\n把译文回译成原语言，标注真实语义漂移点（风格差异忽略），输出漂移清单。",
+  "revise": "按漂移清单修订。{SPEC}\n\n【译文】\n{DRAFT}\n\n【漂移清单】\n{FEEDBACK}\n\n输出修订后完整译文 + glossary（≥10条术语对照）。",
+  "factcheck": "核查员。{SPEC}\n\n【修订译文】\n{DRAFT}\n\n【原文】\n{src}\n\n逐段抽查译文与原文的术语一致性、数值/人名是否漂移，输出核查结论。",
+  "final": "输出最终JSON。{SPEC}\n\n【修订译文】\n{DRAFT}\n\n只输出JSON：{id,title,direction,source,translation,back_check,glossary,word_count}。"
+}

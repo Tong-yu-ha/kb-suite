@@ -1,0 +1,7 @@
+{
+  "draft": "你是技术文档作者。{SPEC}\n\n【源码】（目标文件）\n{src}\n\n【本条目】id={ID} 文件：{TITLE}\n产出文档：purpose≥200字、params≥3（每个detail≥60字）、edges≥5、examples≥3（可跑、含explain）、counterexample、test。代码必须贴合真实签名。",
+  "review": "你是编辑。{SPEC}\n\n【文档稿】\n{DRAFT}\n\n挑：签名不符、示例不可跑、边界遗漏、口径不一。只输出问题清单。",
+  "factcheck": "你是核查员，对照源码。{SPEC}\n\n【文档稿】\n{DRAFT}\n\n【编辑问题】\n{FEEDBACK}\n\n逐条核对源码：参数名/类型/默认值/异常是否属实。给出逐条结论。",
+  "revise": "按清单修订。{SPEC}\n\n【文档稿】\n{DRAFT}\n\n【编辑问题】\n{FEEDBACK}\n\n【核查结论】\n{FACT}\n\n输出修订后完整文档，全部闭环。",
+  "final": "输出最终JSON。{SPEC}\n\n【修订稿】\n{DRAFT}\n\n只输出JSON：{id,title,category,purpose,params,edges,examples,counterexample,test,word_count}。"
+}

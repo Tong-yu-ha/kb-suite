@@ -1,0 +1,7 @@
+{
+  "draft": "你是连载作者。{SPEC}\n\n【CANON 与前文摘要】\n{SUMMARY}\n\n【本章】id={ID}《{TITLE}》 分类：{CATEGORY}\n写正文 800–1200 字：出场人物言行符合CANON，本章目标达成，关键事件推进，结尾留钩子。伏笔要自然。",
+  "review": "你是编辑。{SPEC}\n\n【本章正文】\n{DRAFT}\n\n挑：OOC、节奏拖沓、钩子缺失、伏笔突兀。只输出问题清单。",
+  "factcheck": "你是 continuity 核查员。{SPEC}\n\n【本章正文】\n{DRAFT}\n\n【编辑问题】\n{FEEDBACK}\n\n核查：人物状态与CANON冲突？时间线倒退？伏笔重复或漏收？给出逐条结论。",
+  "revise": "按清单修订。{SPEC}\n\n【正文】\n{DRAFT}\n\n【编辑问题】\n{FEEDBACK}\n\n【核查结论】\n{FACT}\n\n输出修订后完整正文，问题全部闭环。",
+  "final": "输出本章JSON。{SPEC}\n\n【修订稿】\n{DRAFT}\n\n只输出JSON：{id,title,act,text,word_count,foreshadow:[],threads:[],timeline:{day,place}}。"
+}
