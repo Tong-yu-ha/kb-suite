@@ -7,7 +7,10 @@ const suite = ws + '/kb-suite';
 
 const PROJS = [
   { dir: 'kb-cs',        title: '计算机科学百科', render: 'cs',     field: 'category' },
-  { dir: 'kb-novel',     title: '长篇连载小说',   render: 'novel',  field: null },
+  { dir: 'kb-novel',     title: '长篇连载小说·奇幻',   render: 'novel',  field: null },
+  { dir: 'kb-novel2',    title: '长篇连载小说·科幻',   render: 'novel',  field: null },
+  { dir: 'kb-novel3',    title: '长篇连载小说·悬疑',   render: 'novel',  field: null },
+  { dir: 'kb-novel4',    title: '长篇连载小说·武侠',   render: 'novel',  field: null },
   { dir: 'kb-docs',      title: '代码文档化',     render: 'docs',   field: 'category' },
   { dir: 'kb-dataset',   title: '合成数据集',     render: 'dataset',field: 'category' },
   { dir: 'kb-translate', title: '语料译文·实例1', render: 'translate',field: null },

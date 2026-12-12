@@ -1,4 +1,4 @@
-# 计算机科学百科（427 条）
+# 计算机科学百科（696 条）
 
 
 ## 算法与数据结构/算法基础
@@ -205,7 +205,118 @@
 | inode | [打开](entries/sys-049.md) |
 | inode·深入原理 | [打开](entries/sys-051.md) |
 | inode·工程实现 | [打开](entries/sys-052.md) |
+| TCP（传输控制协议） | [打开](entries/tcp.md) |
+| inode·应用场景 | [打开](entries/sys-009.md) |
 | 磁盘调度算法 | [打开](entries/sys-055.md) |
+| 磁盘调度算法·历史源流 | [打开](entries/sys-056.md) |
+| 中断机制·深入原理 | [打开](entries/sys-063.md) |
+| 中断机制·横向对比 | [打开](entries/sys-065.md) |
+| 系统调用·深入原理 | [打开](entries/sys-069.md) |
+| 系统调用·工程实现 | [打开](entries/sys-070.md) |
+| 系统调用·横向对比 | [打开](entries/sys-071.md) |
+| 临界区问题·深入原理 | [打开](entries/sys-075.md) |
+| TCP拥塞控制 | [打开](entries/tcp-congestion-control.md) |
+| 临界区问题·横向对比 | [打开](entries/sys-077.md) |
+| 互斥锁 | [打开](entries/sys-079.md) |
+| 互斥锁·深入原理 | [打开](entries/sys-081.md) |
+| 互斥锁·横向对比 | [打开](entries/sys-083.md) |
+| TCP（传输控制协议） | [打开](entries/csnettransporttcp.md) |
+| 条件变量·历史源流 | [打开](entries/sys-092.md) |
+| 条件变量·深入原理 | [打开](entries/sys-093.md) |
+| 条件变量·工程实现 | [打开](entries/sys-094.md) |
+| 条件变量·横向对比 | [打开](entries/sys-095.md) |
+| 条件变量·应用场景 | [打开](entries/sys-096.md) |
+| 信号量·历史源流 | [打开](entries/sys-098.md) |
+| 信号量·工程实现 | [打开](entries/sys-100.md) |
+| 信号量·横向对比 | [打开](entries/sys-101.md) |
+| 管程·历史源流 | [打开](entries/sys-104.md) |
+| 管程·工程实现 | [打开](entries/sys-106.md) |
+| 乐观并发控制·历史源流 | [打开](entries/sys-110.md) |
+| 乐观并发控制·横向对比 | [打开](entries/sys-113.md) |
+| 无锁数据结构·历史源流 | [打开](entries/sys-116.md) |
+| zfrIDsOdEIgoVrZZ | [打开](entries/zfrIDsOdEIgoVrZZ.md) |
+| 无锁数据结构·应用场景 | [打开](entries/sys-120.md) |
+| 线程池·横向对比 | [打开](entries/sys-125.md) |
+| 协程 | [打开](entries/sys-127.md) |
+| 内存分配器·工程实现 | [打开](entries/sys-136.md) |
+| 引用计数·历史源流 | [打开](entries/sys-140.md) |
+| 引用计数·深入原理 | [打开](entries/sys-141.md) |
+| 引用计数·横向对比 | [打开](entries/sys-143.md) |
+| TCP拥塞控制 | [打开](entries/csnetworktcp_concergestion_control.md) |
+| 标记清除垃圾回收·应用场景 | [打开](entries/sys-148.md) |
+| 分代回收·历史源流 | [打开](entries/sys-152.md) |
+| 分代回收·应用场景 | [打开](entries/sys-156.md) |
+| 哈希表 | [打开](entries/MQFUPAZzCxvWujXx.md) |
+| 地址空间布局随机化·历史源流 | [打开](entries/sys-164.md) |
+| 地址空间布局随机化·横向对比 | [打开](entries/sys-167.md) |
+| 栈与堆的区别 | [打开](entries/stack-vs-heap.md) |
+| 栈与堆的区别·横向对比 | [打开](entries/sys-173.md) |
+| 栈与堆的区别·应用场景 | [打开](entries/sys-174.md) |
+| TCP拥塞控制·应用场景 | [打开](entries/sys-186.md) |
+| TCP流量控制 | [打开](entries/sys-187.md) |
+| TCP流量控制·深入原理 | [打开](entries/sys-189.md) |
+| TCP流量控制·工程实现 | [打开](entries/sys-190.md) |
+| TCP流量控制·横向对比 | [打开](entries/sys-191.md) |
+| 进程与线程 | [打开](entries/UBdaZqgPyvDzNQDa.md) |
+| 路由算法 | [打开](entries/sys-205.md) |
+| 路由算法 | [打开](entries/sys-207.md) |
+| 路由算法·工程实现 | [打开](entries/sys-208.md) |
+| ARP与MAC地址·工程实现 | [打开](entries/sys-214.md) |
+| ARP与MAC地址·横向对比 | [打开](entries/sys-215.md) |
+| ARP与MAC地址·应用场景 | [打开](entries/sys-216.md) |
+| NAT·横向对比 | [打开](entries/sys-221.md) |
+| CDN原理 | [打开](entries/sys-223.md) |
+| DNS解析·工程实现 | [打开](entries/sys-232.md) |
+| TLS握手·工程实现 | [打开](entries/sys-238.md) |
+| TLS握手·横向对比 | [打开](entries/sys-239.md) |
+| HTTP/1.1 | [打开](entries/sys-241.md) |
+| HTTP/1.1·历史源流 | [打开](entries/sys-242.md) |
+| HTTP/1.1·深入原理 | [打开](entries/sys-243.md) |
+| 布隆过滤器 | [打开](entries/data-structurebloom-filter.md) |
+| 传输控制协议（TCP） | [打开](entries/eFiAuOrLrKXbzMly.md) |
+| HTTP/1.1·应用场景 | [打开](entries/sys-246.md) |
+| HTTP/2 | [打开](entries/sys-247.md) |
+| HTTP/2·历史源流 | [打开](entries/sys-248.md) |
+| 布隆过滤器 | [打开](entries/bloom-filter.md) |
+| HTTP/2·工程实现 | [打开](entries/sys-250.md) |
+| HTTP/2·横向对比 | [打开](entries/sys-251.md) |
+| HTTP/2·应用场景 | [打开](entries/sys-252.md) |
+| HTTP/3·历史源流 | [打开](entries/sys-254.md) |
+| HTTP/3·深入原理 | [打开](entries/sys-255.md) |
+| HTTP/3·工程实现 | [打开](entries/sys-256.md) |
+| HTTP/3·应用场景 | [打开](entries/sys-258.md) |
+| WebSocket | [打开](entries/sys-265.md) |
+| WebSocket·工程实现 | [打开](entries/sys-268.md) |
+| WebSocket·应用场景 | [打开](entries/sys-270.md) |
+| MQTT·横向对比 | [打开](entries/sys-275.md) |
+| MQTT·应用场景 | [打开](entries/sys-276.md) |
+| ACID | [打开](entries/sys-277.md) |
+| 哈希表（散列表） | [打开](entries/aMOfAMfYSWqipEWU.md) |
+| ACID·应用场景 | [打开](entries/sys-282.md) |
+| 事务隔离级别·历史源流 | [打开](entries/sys-284.md) |
+| 事务隔离级别 | [打开](entries/sys-285.md) |
+| 事务隔离级别·应用场景 | [打开](entries/sys-288.md) |
+| MVCC | [打开](entries/sys-289.md) |
+| MVCC·历史源流 | [打开](entries/sys-290.md) |
+| MVCC·深入原理 | [打开](entries/sys-291.md) |
+| MVCC·横向对比 | [打开](entries/sys-293.md) |
+| MVCC·应用场景 | [打开](entries/sys-294.md) |
+| 预写式日志WAL·历史源流 | [打开](entries/sys-296.md) |
+| 预写式日志WAL·工程实现 | [打开](entries/sys-298.md) |
+| 预写式日志WAL·横向对比 | [打开](entries/sys-299.md) |
+| 预写式日志WAL·应用场景 | [打开](entries/sys-300.md) |
+| B+树索引·深入原理 | [打开](entries/sys-303.md) |
+| B+树索引·工程实现 | [打开](entries/sys-304.md) |
+| 查询优化器 | [打开](entries/sys-309.md) |
+| 查询优化器·应用场景 | [打开](entries/sys-312.md) |
+| 两阶段提交·工程实现 | [打开](entries/sys-316.md) |
+| 两阶段提交·应用场景 | [打开](entries/sys-318.md) |
+| Raft共识 | [打开](entries/sys-325.md) |
+| Raft共识·工程实现 | [打开](entries/sys-328.md) |
+| Paxos | [打开](entries/sys-331.md) |
+| Paxos·深入原理 | [打开](entries/sys-333.md) |
+| 列式存储 | [打开](entries/sys-337.md) |
+| 向量化执行 | [打开](entries/sys-343.md) |
 
 ## 网络/传输层
 
@@ -246,6 +357,26 @@
 | TCP拥塞控制 | [打开](entries/paOpaJAhPAnPauQlfFE.md) |
 | TCP拥塞控制 | [打开](entries/zHyFwIwQCkfcnswY.md) |
 | 传输控制协议（TCP） | [打开](entries/tcp.md) |
+| TCP拥塞控制 | [打开](entries/tcp-congestion-control.md) |
+| 传输控制协议（TCP） | [打开](entries/TCP.md) |
+| TCP拥塞控制 | [打开](entries/[VyOwtJEBoWkhvyoX].md) |
+| TCP 拥塞控制 | [打开](entries/net-tcp-congestion-control.md) |
+| TCP拥塞控制 | [打开](entries/network-tcp-congestion-control.md) |
+| 传输控制协议 | [打开](entries/TCP.md) |
+| 传输控制协议（TCP） | [打开](entries/CS-NET-002.md) |
+| TCP（传输控制协议） | [打开](entries/cstcp.md) |
+| TCP三次握手 | [打开](entries/sys-177.md) |
+| TCP三次握手·应用场景 | [打开](entries/sys-180.md) |
+| 传输控制协议（TCP） | [打开](entries/tcp.md) |
+| 传输控制协议（TCP） | [打开](entries/tcp.md) |
+| UDP | [打开](entries/sys-193.md) |
+| UDP·工程实现 | [打开](entries/sys-196.md) |
+| UDP·横向对比 | [打开](entries/sys-197.md) |
+| TCP拥塞控制 | [打开](entries/[RQMtUwElmqpcbulX].md) |
+| TCP（传输控制协议） | [打开](entries/cs.network.tcp.md) |
+| 传输控制协议（TCP） | [打开](entries/网络传输层TCP.md) |
+| 传输控制协议（TCP） | [打开](entries/tcp.md) |
+| 传输控制协议（TCP） | [打开](entries/tcp.md) |
 
 ## 网络/应用层
 
@@ -255,6 +386,8 @@
 | 域名系统（DNS） | [打开](entries/dns.md) |
 | DNS域名系统 | [打开](entries/dns-domain-name-system.md) |
 | 域名系统（DNS） | [打开](entries/dns.md) |
+| DNS（域名系统） | [打开](entries/netdns.md) |
+| MQTT | [打开](entries/sys-271.md) |
 
 ## 计算机科学/数据结构
 
@@ -364,6 +497,7 @@
 | 条目 | 链接 |
 |---|---|
 | 计算机科学百科条目规范 | [打开](entries/pvJNIyDwyLVbaHBf.md) |
+| 计算机科学百科条目规范 | [打开](entries/FwcalDiZtkWyXDBr.md) |
 
 ## 算法/查找
 
@@ -450,6 +584,8 @@
 | 条目 | 链接 |
 |---|---|
 | 哈希表 | [打开](entries/nTzLczqhAogEhnyT.md) |
+| 哈希表 | [打开](entries/CS-HashTable.md) |
+| 哈希表 | [打开](entries/dXDqTzpnwPumhFcV.md) |
 
 ## 网络/DNS
 
@@ -588,17 +724,265 @@
 | 页面置换算法·应用场景 | [打开](entries/sys-042.md) |
 | 文件系统·历史源流 | [打开](entries/sys-044.md) |
 | 文件系统·工程实现 | [打开](entries/sys-046.md) |
+| inode·历史源流 | [打开](entries/sys-050.md) |
 | 磁盘调度算法·深入原理 | [打开](entries/sys-057.md) |
 | 磁盘调度算法·工程实现 | [打开](entries/sys-058.md) |
+| 磁盘调度算法·横向对比 | [打开](entries/sys-059.md) |
+| 磁盘调度算法·应用场景 | [打开](entries/sys-060.md) |
+| 中断机制·历史源流 | [打开](entries/sys-062.md) |
+| 中断机制 | [打开](entries/sys-066.md) |
+| 系统调用·历史源流 | [打开](entries/sys-068.md) |
 
 ## 规范/百科条目
 
 | 条目 | 链接 |
 |---|---|
 | 计算机科学百科条目规范 | [打开](entries/dLUrbCPNfACQOYsr.md) |
+| 计算机科学百科条目规范 | [打开](entries/owOPnSjjYwchhEHf.md) |
 
 ## 计算机科学/概述
 
 | 条目 | 链接 |
 |---|---|
 | 计算机科学 | [打开](entries/ZdbopGlECtStgbPw.md) |
+
+## 规范/百科编写
+
+| 条目 | 链接 |
+|---|---|
+| 计算机科学百科条目规范 | [打开](entries/BXUOWpGlUsFPLfEe.md) |
+
+## 系统与网络/并发与同步
+
+| 条目 | 链接 |
+|---|---|
+| 临界区问题 | [打开](entries/sys-073.md) |
+| 临界区问题·应用场景 | [打开](entries/sys-078.md) |
+| 互斥锁·历史源流 | [打开](entries/sys-080.md) |
+| 互斥锁·工程实现 | [打开](entries/sys-082.md) |
+| 自旋锁 | [打开](entries/sys-085.md) |
+| 自旋锁·历史源流 | [打开](entries/sys-086.md) |
+| 自旋锁·深入原理 | [打开](entries/sys-087.md) |
+| 自旋锁·横向对比 | [打开](entries/sys-089.md) |
+| 自旋锁·应用场景 | [打开](entries/sys-090.md) |
+| 条件变量 | [打开](entries/sys-091.md) |
+| 信号量 | [打开](entries/sys-097.md) |
+| 信号量·深入原理 | [打开](entries/sys-099.md) |
+| 管程 | [打开](entries/sys-103.md) |
+| 管程·应用场景 | [打开](entries/sys-108.md) |
+| 乐观并发控制 | [打开](entries/sys-109.md) |
+| 乐观并发控制·深入原理 | [打开](entries/sys-111.md) |
+| 乐观并发控制·工程实现 | [打开](entries/sys-112.md) |
+| 无锁数据结构 | [打开](entries/sys-115.md) |
+| 无锁数据结构·横向对比 | [打开](entries/sys-119.md) |
+| 线程池 | [打开](entries/sys-121.md) |
+| 线程池·历史源流 | [打开](entries/sys-122.md) |
+| 线程池·深入原理 | [打开](entries/sys-123.md) |
+| 线程池·工程实现 | [打开](entries/sys-124.md) |
+| 线程池·应用场景 | [打开](entries/sys-126.md) |
+| 协程·历史源流 | [打开](entries/sys-128.md) |
+| 协程·工程实现 | [打开](entries/sys-130.md) |
+| 协程·横向对比 | [打开](entries/sys-131.md) |
+| 协程·应用场景 | [打开](entries/sys-132.md) |
+
+## 规范/条目规范
+
+| 条目 | 链接 |
+|---|---|
+| 计算机科学百科条目规范 | [打开](entries/dqJMrkuNwZRDrmLX.md) |
+
+## 分布式系统/共识算法
+
+| 条目 | 链接 |
+|---|---|
+| 拜占庭容错共识 | [打开](entries/dtMdjMdqmlGSquRy.md) |
+
+## 系统与网络/内存管理
+
+| 条目 | 链接 |
+|---|---|
+| 内存分配器·深入原理 | [打开](entries/sys-135.md) |
+| 内存分配器·横向对比 | [打开](entries/sys-137.md) |
+| 内存分配器·应用场景 | [打开](entries/sys-138.md) |
+| 引用计数 | [打开](entries/sys-139.md) |
+| 引用计数·工程实现 | [打开](entries/sys-142.md) |
+| 引用计数·应用场景 | [打开](entries/sys-144.md) |
+| 标记清除垃圾回收·历史源流 | [打开](entries/sys-146.md) |
+| 标记清除垃圾回收 | [打开](entries/sys-147.md) |
+| 标记清除垃圾回收·横向对比 | [打开](entries/sys-149.md) |
+| 分代回收 | [打开](entries/sys-151.md) |
+| 分代回收·工程实现 | [打开](entries/sys-154.md) |
+| 分代回收·横向对比 | [打开](entries/sys-155.md) |
+| 压缩式GC | [打开](entries/sys-157.md) |
+| 压缩式GC·历史源流 | [打开](entries/sys-158.md) |
+| 压缩式GC | [打开](entries/sys-159.md) |
+| 压缩式GC·工程实现 | [打开](entries/sys-160.md) |
+| 地址空间布局随机化·深入原理 | [打开](entries/sys-165.md) |
+| 地址空间布局随机化·工程实现 | [打开](entries/sys-166.md) |
+| 栈与堆的区别 | [打开](entries/sys-169.md) |
+| 栈与堆的区别·历史源流 | [打开](entries/sys-170.md) |
+| 栈与堆的区别·深入原理 | [打开](entries/sys-171.md) |
+
+## 系统与网络/计算机网络
+
+| 条目 | 链接 |
+|---|---|
+| TCP三次握手 | [打开](entries/sys-175.md) |
+| TCP三次握手·历史源流 | [打开](entries/sys-176.md) |
+| TCP三次握手·横向对比 | [打开](entries/sys-179.md) |
+| TCP拥塞控制 | [打开](entries/sys-181.md) |
+| TCP拥塞控制·横向对比 | [打开](entries/sys-185.md) |
+| TCP流量控制与拥塞控制·历史源流 | [打开](entries/sys-188.md) |
+| UDP·历史源流 | [打开](entries/sys-194.md) |
+| IP协议族 | [打开](entries/sys-199.md) |
+| IP协议族·历史源流 | [打开](entries/sys-200.md) |
+| IP协议族·工程实现 | [打开](entries/sys-202.md) |
+| IP协议族·应用场景 | [打开](entries/sys-204.md) |
+| 路由算法·历史源流 | [打开](entries/sys-206.md) |
+| ARP与MAC地址·历史源流 | [打开](entries/sys-212.md) |
+| ARP与MAC地址 | [打开](entries/sys-213.md) |
+| NAT·历史源流 | [打开](entries/sys-218.md) |
+| NAT·深入原理 | [打开](entries/sys-219.md) |
+| NAT·应用场景 | [打开](entries/sys-222.md) |
+| CDN原理·历史源流 | [打开](entries/sys-224.md) |
+| CDN原理·深入原理 | [打开](entries/sys-225.md) |
+| CDN原理·应用场景 | [打开](entries/sys-228.md) |
+| DNS解析 | [打开](entries/sys-229.md) |
+| DNS解析·历史源流 | [打开](entries/sys-230.md) |
+| DNS解析·深入原理 | [打开](entries/sys-231.md) |
+| DNS解析·横向对比 | [打开](entries/sys-233.md) |
+| TLS握手 | [打开](entries/sys-235.md) |
+| HTTP/3 | [打开](entries/sys-253.md) |
+| QUIC | [打开](entries/sys-259.md) |
+| QUIC·历史源流 | [打开](entries/sys-260.md) |
+| QUIC·深入原理 | [打开](entries/sys-261.md) |
+| QUIC·工程实现 | [打开](entries/sys-262.md) |
+| QUIC·横向对比 | [打开](entries/sys-263.md) |
+| QUIC·应用场景 | [打开](entries/sys-264.md) |
+| WebSocket·历史源流 | [打开](entries/sys-266.md) |
+| WebSocket·深入原理 | [打开](entries/sys-267.md) |
+| WebSocket·横向对比 | [打开](entries/sys-269.md) |
+| MQTT·深入原理 | [打开](entries/sys-273.md) |
+
+## 计算机科学/信息组织
+
+| 条目 | 链接 |
+|---|---|
+| 计算机科学百科条目规范 | [打开](entries/FwiJTidhAAQswwcB.md) |
+
+## 网络/路由
+
+| 条目 | 链接 |
+|---|---|
+| 路由算法·应用场景 | [打开](entries/sys-210.md) |
+
+## 数据结构与算法/哈希表
+
+| 条目 | 链接 |
+|---|---|
+| 哈希表 | [打开](entries/XXcOfEJjnlLLvAuW.md) |
+
+## 操作系统/调度
+
+| 条目 | 链接 |
+|---|---|
+| CPU调度 | [打开](entries/os.CPU调度.md) |
+
+## 计算机科学/体系结构
+
+| 条目 | 链接 |
+|---|---|
+| 缓存 | [打开](entries/faXLFhBkXMGkNjSa.md) |
+
+## 网络/传输层（待 catalog 核验）
+
+| 条目 | 链接 |
+|---|---|
+| TLS握手·应用场景（待 catalog 逐字核验） | [打开](entries/（待catalog核验：draft阶段未提供条目id）.md) |
+
+## 计算机/操作系统/内存管理
+
+| 条目 | 链接 |
+|---|---|
+| 虚拟内存 | [打开](entries/LAZuVtToABQtGSCV.md) |
+
+## 系统与网络/数据库
+
+| 条目 | 链接 |
+|---|---|
+| ACID·历史源流 | [打开](entries/sys-278.md) |
+| ACID·工程实现 | [打开](entries/sys-280.md) |
+| ACID·横向对比 | [打开](entries/sys-281.md) |
+| 事务隔离级别·横向对比 | [打开](entries/sys-287.md) |
+| MVCC·工程实现 | [打开](entries/sys-292.md) |
+| B+树索引 | [打开](entries/sys-301.md) |
+| B+树索引·历史源流 | [打开](entries/sys-302.md) |
+| B+树索引·横向对比 | [打开](entries/sys-305.md) |
+| B+树索引·应用场景 | [打开](entries/sys-306.md) |
+| 查询优化器·历史源流 | [打开](entries/sys-308.md) |
+| 查询优化器·工程实现 | [打开](entries/sys-310.md) |
+| 查询优化器·横向对比 | [打开](entries/sys-311.md) |
+| 两阶段提交 | [打开](entries/sys-313.md) |
+| 两阶段提交·深入原理 | [打开](entries/sys-315.md) |
+| 两阶段提交·横向对比 | [打开](entries/sys-317.md) |
+| CAP定理·历史源流 | [打开](entries/sys-320.md) |
+| CAP定理·横向对比 | [打开](entries/sys-323.md) |
+| CAP定理·应用场景 | [打开](entries/sys-324.md) |
+| 列式存储·历史源流 | [打开](entries/sys-338.md) |
+| 列式存储 | [打开](entries/sys-339.md) |
+| 列式存储·工程实现 | [打开](entries/sys-340.md) |
+| 列式存储·应用场景 | [打开](entries/sys-342.md) |
+
+## 数据库/存储与恢复
+
+| 条目 | 链接 |
+|---|---|
+| 预写式日志 | [打开](entries/db-wal.md) |
+
+## 数据库/查询处理
+
+| 条目 | 链接 |
+|---|---|
+| 查询优化器 | [打开](entries/sys-302.md) |
+
+## 计算机科学/操作系统/内存管理
+
+| 条目 | 链接 |
+|---|---|
+| 虚拟内存 | [打开](entries/virtual-memory.md) |
+
+## 系统和网络/数据库
+
+| 条目 | 链接 |
+|---|---|
+| CAP定理 | [打开](entries/sys-319.md) |
+
+## 计算机体系结构/存储管理
+
+| 条目 | 链接 |
+|---|---|
+| 虚拟内存 | [打开](entries/cs-arch-virtual-memory.md) |
+
+## 系统与网络/分布式系统
+
+| 条目 | 链接 |
+|---|---|
+| Paxos·历史源流 | [打开](entries/sys-332.md) |
+
+## 规范/条目结构
+
+| 条目 | 链接 |
+|---|---|
+| 计算机科学百科条目规范 | [打开](entries/jgyYIKcfPCeVRmui.md) |
+
+## 算法/搜索与优化
+
+| 条目 | 链接 |
+|---|---|
+| A*搜索算法 | [打开](entries/CS-ALG-ASTAR.md) |
+
+## 分布式系统/共识算法/应用场景
+
+| 条目 | 链接 |
+|---|---|
+| Paxos·应用场景 | [打开](entries/sys-336.md) |
