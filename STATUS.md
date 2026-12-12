@@ -12,9 +12,12 @@
 | 项目 | 进度 | 备注 |
 |---|---|---|
 | kb-cs | ~150/1764 | 并发 8 |
-| kb-novel | ~136/500 | 并发 8 |
-| kb-dataset | ~473/2400 | 并发 16 |
+| kb-novel | ~138/500 | 并发 8 |
+| kb-dataset | ~489/2400 | 并发 16 |
 | kb-arena | round 2/10 | 12 路，state_r1.json 断点 |
+| kb-docs | 119 条（终态） | 验收 OK=84/FAIL=34，FAIL 为 salvage 条目 |
+
+产物已推仓库（content/index.html 阅读器 + entries JSON），双击 index.html 即读。
 
 ## 累计
 

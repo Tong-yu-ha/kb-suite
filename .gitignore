@@ -1,4 +1,4 @@
-# 生成产物，不入库
+# 生成产物，不入库（content/ 下已发布的产物除外）
 catalog.jsonl
 done.jsonl
 usage.jsonl
@@ -6,3 +6,7 @@ entries/
 __pycache__/
 *.pyc
 .DS_Store
+!content/
+!content/entries/
+!content/entries/**
+!index.html

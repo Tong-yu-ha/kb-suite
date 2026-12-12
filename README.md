@@ -37,6 +37,16 @@ python validate.py                                                       # 验�
 
 schema 100% 通过 / 交叉引用零死链 / 字数达标 / 重复率 <3% / 抽检事实错误率 <5%。
 
+## 产物阅读
+
+生成的内容已随仓库发布，双击即读：
+
+- [index.html](index.html) — 总入口，链接六个项目
+- 各项目 `content/index.html` — 该项目全部条目的可读页面（百科/小说章节/文档/数据集/译文）
+- 各项目 `content/entries/*.json` — 原始条目（程序化用）
+
+重新生成阅读页：`node gen_viewer.js`（读取本机工作区的 entries）。
+
 ## 运行记录
 
 见 [STATUS.md](STATUS.md)。
