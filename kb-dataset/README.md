@@ -13,8 +13,7 @@ $env:CONCURRENCY="24"; python ..\runner.py
 python validate.py    # 末尾报重复率，验收线 <3%
 ```
 
-## 消耗估算
-2400 条 × 5 遍 × (SPEC 1k + 稿 2k + nonce) ≈ 输入 **4000 万 + 输出 1200 万 token**。
+
 ## 验收线
 条数达标；validate 100% 通过；重复率 <3%；抽检准确率（人工 50 条）。
 

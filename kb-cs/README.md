@@ -13,10 +13,6 @@ $env:CONCURRENCY="16"; python ..\runner.py
 python validate.py
 ```
 
-## 消耗估算（1764 条 × 5 遍）
-
-- 输入：SPEC≈1k + 前文摘要≤3k + 修订稿≈3k ≈ 7k/遍 → 1764×5×7k ≈ **6200 万 prompt token**
-- 输出：5 遍合计 ≈ 6k/条 → 1764×6k ≈ **1060 万 completion token**（reasoning 档另计）
 
 ## 验收线
 
@@ -28,9 +24,6 @@ python validate.py
 | 字数 | 每条 ≥2000 |
 | 抽检 | 50 条人工/二次核查，事实错误率 <5% |
 
-## 提速旋钮
-
-`CONCURRENCY`（受 RPM/TPM 限制）、`MAX_TOKENS`、把 SPEC 里字数要求调高、前文摘要窗口加大（runner 里 `[-3000:]`）。
 
 ## 产物阅读
 

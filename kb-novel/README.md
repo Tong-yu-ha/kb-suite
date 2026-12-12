@@ -13,8 +13,7 @@ $env:CONCURRENCY="4"; python ..\runner.py    # 低并发保连续性，或按卷
 python validate.py
 ```
 
-## 消耗估算
-500 章 × 5 遍，前文摘要最高 3000 字滚到后期 → 输入约 **1.5 亿 token**，输出约 **45 万字 ≈ 700 万 token**。
+
 ## 验收线
 章数达标（books×100）；每章 800–1200 字；伏笔登记 100% 覆盖；validate 100% 通过。
 ## 注意
