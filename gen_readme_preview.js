@@ -18,15 +18,14 @@ function excerpt(dir, maxLen) {
   if (!fs.existsSync(d)) return '（暂无）';
   const files = fs.readdirSync(d).filter(f => f.endsWith('.json'));
   if (!files.length) return '（暂无）';
-  try {
-    const e = JSON.parse(fs.readFileSync(path.join(d, files[0]), 'utf8'));
-    const parts = [];
-    if (e.title) parts.push(`**${e.title}**`);
-    for (const k of ['definition', 'purpose', 'text', 'prompt', 'translation']) {
-      if (e[k] && typeof e[k] === 'string' && e[k].length) { parts.push(String(e[k]).slice(0, maxLen)); break; }
-    }
-    return parts.join('\n\n') || '（条目为结构化数据，见链接）';
-  } catch { return '（读取失败）'; }
+  const entries = files.map(f => { try { return JSON.parse(fs.readFileSync(path.join(d, f), 'utf8')); } catch { return null; } }).filter(Boolean);
+  const e = entries.slice().sort((a, b) => (b.text || '').length - (a.text || '').length)[0] || entries[0];
+  const parts = [];
+  if (e.title) parts.push(`**${e.title}**`);
+  for (const k of ['definition', 'purpose', 'text', 'prompt', 'translation']) {
+    if (e[k] && typeof e[k] === 'string' && e[k].length) { parts.push(String(e[k]).slice(0, maxLen)); break; }
+  }
+  return parts.join('\n\n') || '（条目为结构化数据，见链接）';
 }
 
 let section = '\n## 直接阅读（README 首页节选）\n\n';
