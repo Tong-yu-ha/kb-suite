@@ -95,7 +95,7 @@ async def _one(s, cfg, dry, refs):
     if dry:
         entry = stub(c, refs)
     else:
-        m = re.search(r"\{.*\}", texts["final"], re.S)
+        m = re.search(r"\{.*\}", texts["final"] or "", re.S)
         if not m:
             # salvage：final 挂了就拿 revise 稿重建条目（翻译类项目通用）
             gs = re.findall(r"\{[^{}]*\"term\"[^{}]*\}", texts.get("revise", ""), re.S)
