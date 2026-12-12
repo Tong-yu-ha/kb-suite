@@ -9,7 +9,7 @@
 | [kb-novel2 小说·科幻](kb-novel2/content/index.md) | 长篇连载科幻 | 500 章 |
 | [kb-novel3 小说·悬疑](kb-novel3/content/index.md) | 长篇连载悬疑 | 500 章 |
 | [kb-novel4 小说·武侠](kb-novel4/content/index.md) | 长篇连载武侠 | 500 章 |
-| [kb-docs 文档](kb-docs/content/index.md) | 代码库全量文档化 | 按仓库 |
+| [kb-docs 文档](kb-docs/content/index.md) | 代码库全量文档化（待扫真实仓库） | 按仓库 |
 | [kb-dataset 数据集](kb-dataset/content/index.md) | 合成评测数据集 | 2400 条 |
 | [kb-translate 译文](kb-translate2/content/index.md) | 语料双向翻译 | 4 实例 × 60 段 |
 | [kb-arena](kb-arena/README.md) | 自博弈评审场 | 200 篇 × 10 轮 |
@@ -70,14 +70,12 @@
 话说时值深秋，暮色四合。一座孤零零的客栈立在官道岔口，檐角挂着两盏风灯，被风吹得忽明忽暗。店小二正趴在柜台上打盹，忽听得门外马蹄声急，由远及近，来得极快。
 ```
 
-### 代码文档化（119 篇）
+### 代码文档化
 
-[119 篇全量 → 直接打开](kb-docs/content/index.md)
+[kb-docs → 待扫真实仓库后生成](kb-docs/content/index.md)
 
 ```
-**kb-arena/arena.py**
-
-arena.py 是 kb-arena 包的核心协调模块，提供 Arena 类来注册待测函数、批量执行任务、收集结果并生成可读报告。它把「注册 → 运行 → 报告 → 持久化」的流程封装成统一接口……
+（kb-docs 需指定真实代码仓库路径扫描：python gen_catalog.py <仓库路径>）
 ```
 
 ## 跑法

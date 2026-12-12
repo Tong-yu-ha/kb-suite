@@ -1,4 +1,4 @@
-# 计算机科学百科（696 条）
+# 计算机科学百科（723 条）
 
 
 ## 算法与数据结构/算法基础
@@ -261,9 +261,11 @@
 | 路由算法 | [打开](entries/sys-205.md) |
 | 路由算法 | [打开](entries/sys-207.md) |
 | 路由算法·工程实现 | [打开](entries/sys-208.md) |
+| 路由算法·横向对比 | [打开](entries/sys-209.md) |
 | ARP与MAC地址·工程实现 | [打开](entries/sys-214.md) |
 | ARP与MAC地址·横向对比 | [打开](entries/sys-215.md) |
 | ARP与MAC地址·应用场景 | [打开](entries/sys-216.md) |
+| NAT·工程实现 | [打开](entries/sys-220.md) |
 | NAT·横向对比 | [打开](entries/sys-221.md) |
 | CDN原理 | [打开](entries/sys-223.md) |
 | DNS解析·工程实现 | [打开](entries/sys-232.md) |
@@ -317,6 +319,12 @@
 | Paxos·深入原理 | [打开](entries/sys-333.md) |
 | 列式存储 | [打开](entries/sys-337.md) |
 | 向量化执行 | [打开](entries/sys-343.md) |
+| 向量化执行·历史源流 | [打开](entries/sys-344.md) |
+| 向量化执行·工程实现 | [打开](entries/sys-346.md) |
+| 向量化执行·应用场景 | [打开](entries/sys-348.md) |
+| 词法分析·应用场景 | [打开](entries/sys-354.md) |
+| 语法分析 | [打开](entries/sys-355.md) |
+| 语法分析·应用场景 | [打开](entries/sys-360.md) |
 
 ## 网络/传输层
 
@@ -377,6 +385,7 @@
 | 传输控制协议（TCP） | [打开](entries/网络传输层TCP.md) |
 | 传输控制协议（TCP） | [打开](entries/tcp.md) |
 | 传输控制协议（TCP） | [打开](entries/tcp.md) |
+| TCP拥塞控制 | [打开](entries/tcp-congestion-control.md) |
 
 ## 网络/应用层
 
@@ -388,6 +397,7 @@
 | 域名系统（DNS） | [打开](entries/dns.md) |
 | DNS（域名系统） | [打开](entries/netdns.md) |
 | MQTT | [打开](entries/sys-271.md) |
+| 域名系统（DNS） | [打开](entries/networkdns.md) |
 
 ## 计算机科学/数据结构
 
@@ -729,6 +739,7 @@
 | 磁盘调度算法·工程实现 | [打开](entries/sys-058.md) |
 | 磁盘调度算法·横向对比 | [打开](entries/sys-059.md) |
 | 磁盘调度算法·应用场景 | [打开](entries/sys-060.md) |
+| 中断机制 | [打开](entries/sys-061.md) |
 | 中断机制·历史源流 | [打开](entries/sys-062.md) |
 | 中断机制 | [打开](entries/sys-066.md) |
 | 系统调用·历史源流 | [打开](entries/sys-068.md) |
@@ -839,6 +850,7 @@
 | IP协议族·工程实现 | [打开](entries/sys-202.md) |
 | IP协议族·应用场景 | [打开](entries/sys-204.md) |
 | 路由算法·历史源流 | [打开](entries/sys-206.md) |
+| ARP与MAC地址 | [打开](entries/sys-211.md) |
 | ARP与MAC地址·历史源流 | [打开](entries/sys-212.md) |
 | ARP与MAC地址 | [打开](entries/sys-213.md) |
 | NAT·历史源流 | [打开](entries/sys-218.md) |
@@ -931,7 +943,9 @@
 | 列式存储·历史源流 | [打开](entries/sys-338.md) |
 | 列式存储 | [打开](entries/sys-339.md) |
 | 列式存储·工程实现 | [打开](entries/sys-340.md) |
+| 列式存储·横向对比 | [打开](entries/sys-341.md) |
 | 列式存储·应用场景 | [打开](entries/sys-342.md) |
+| 向量化执行·深入原理 | [打开](entries/sys-345.md) |
 
 ## 数据库/存储与恢复
 
@@ -986,3 +1000,36 @@
 | 条目 | 链接 |
 |---|---|
 | Paxos·应用场景 | [打开](entries/sys-336.md) |
+
+## 系统与网络/编译原理
+
+| 条目 | 链接 |
+|---|---|
+| 词法分析 | [打开](entries/sys-349.md) |
+| 词法分析·历史源流 | [打开](entries/sys-350.md) |
+| 词法分析·深入原理 | [打开](entries/sys-351.md) |
+| 词法分析·横向对比 | [打开](entries/sys-353.md) |
+| 语法分析·历史源流 | [打开](entries/sys-356.md) |
+| 语法分析·工程实现 | [打开](entries/sys-358.md) |
+| LL与LR分析·横向对比 | [打开](entries/sys-365.md) |
+| LL与LR分析·应用场景 | [打开](entries/sys-366.md) |
+| 文法歧义·工程实现 | [打开](entries/sys-370.md) |
+
+## 编译原理/语法分析
+
+| 条目 | 链接 |
+|---|---|
+| 语法分析·深入原理 | [打开](entries/sys-357.md) |
+
+## 计算机科学/编译原理
+
+| 条目 | 链接 |
+|---|---|
+| LL与LR分析 | [打开](entries/sys-361.md) |
+| LL与LR分析·历史源流 | [打开](entries/sys-362.md) |
+
+## 计算机科学/软件工程/编译原理
+
+| 条目 | 链接 |
+|---|---|
+| 编译器 | [打开](entries/TQlZSHCWoBcJiWZd.md) |
