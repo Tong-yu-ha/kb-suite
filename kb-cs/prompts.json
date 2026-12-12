@@ -3,5 +3,5 @@
   "review": "你是编辑。{SPEC}\n\n【上一稿】\n{DRAFT}\n\n逐条挑错：事实可疑处、空洞段落、死链风险、字数不足项。只输出问题清单，按严重度排序，不要重写。",
   "factcheck": "你是事实核查员。{SPEC}\n\n【上一稿】\n{DRAFT}\n\n【编辑问题清单】\n{FEEDBACK}\n\n逐条核查事实，给出：确认无误 / 需修正（附修正内容）/ 无法核实（应改写为「存在多种说法」）。",
   "revise": "你是作者，按清单修订。{SPEC}\n\n【上一稿】\n{DRAFT}\n\n【编辑问题】\n{FEEDBACK}\n\n【核查结论】\n{FACT}\n\n输出修订后的完整正文，规格同 draft 阶段，全部问题必须闭环。",
-  "final": "你是终审，输出最终JSON。{SPEC}\n\n【修订稿】\n{DRAFT}\n\n只输出一个JSON对象，字段：id,title,definition,mechanism,examples,qa,cross_refs,misconceptions,word_count。必须是合法JSON，不要代码块外文字。"
+  "final": "你是终审，输出最终JSON。{SPEC}\n\n【修订稿】\n{DRAFT}\n\n只输出一个JSON对象，字段：{{id,title,definition,mechanism,examples,qa,cross_refs,misconceptions,word_count}}。必须是合法JSON，不要代码块外文字。"
 }

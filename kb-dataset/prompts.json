@@ -3,5 +3,5 @@
   "review": "你是质检编辑。{SPEC}\n\n【数据稿】\n{DRAFT}\n\n挑：prompt 模糊、答案与 rubric 不对齐、难度名不副实、可被一句话套用的模板题。只输出问题清单。",
   "factcheck": "你是核查员。{SPEC}\n\n【数据稿】\n{DRAFT}\n\n【编辑问题】\n{FEEDBACK}\n\n逐条：答案内部自洽吗？事实类答案可验证吗？adversarial 的攻击向量真实吗？给结论。",
   "revise": "按清单修订。{SPEC}\n\n【数据稿】\n{DRAFT}\n\n【编辑问题】\n{FEEDBACK}\n\n【核查结论】\n{FACT}\n\n输出修订后完整条目，全部闭环。",
-  "final": "输出最终JSON。{SPEC}\n\n【修订稿】\n{DRAFT}\n\n只输出JSON：{id,title,task_type,domain,difficulty,prompt,answer,rubric,self_check,dedup_key}。"
+  "final": "输出最终JSON。{SPEC}\n\n【修订稿】\n{DRAFT}\n\n只输出JSON：{{id,title,task_type,domain,difficulty,prompt,answer,rubric,self_check,dedup_key}}。"
 }

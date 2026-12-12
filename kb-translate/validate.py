@@ -9,14 +9,17 @@ def main():
     for f in sorted(glob.glob("entries/*.json")):
         e = json.load(open(f, encoding="utf-8"))
         errs = []
-        if not a.stub and len(e.get("translation", "")) < len(e.get("src") or e.get("source") or "") * 0.9:
+        src = e.get("src") or e.get("source") or ""
+        tr = e.get("translation") or ""
+        if not a.stub and len(tr) < len(src) * 0.9:
             errs.append("译文<原文90%")
         if len(e.get("glossary") or []) < 10: errs.append("glossary<10")
         if not a.stub and len(e.get("back_check", "")) < 200: errs.append("back_check<200")
+        eid = e.get('id', f.split('\\')[-1].replace('.json',''))
         if errs:
-            bad += 1; print(f"FAIL {e['id']}: {'; '.join(errs)}")
+            bad += 1; print(f"FAIL {eid}: {'; '.join(errs)}")
         else:
-            print(f"OK   {e['id']}")
+            print(f"OK   {eid}")
     n = len(glob.glob('entries/*.json'))
     print(f"\n{n-bad}/{n} 通过")
 
