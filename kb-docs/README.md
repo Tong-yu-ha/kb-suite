@@ -21,4 +21,4 @@ python validate.py
 
 ## 产物阅读
 
-已生成的条目：[content/index.html](content/index.html)（双击式阅读页）
+已生成的条目：[content/index.md](content/index.md)（双击式阅读页）
