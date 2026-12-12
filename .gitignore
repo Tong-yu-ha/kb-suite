@@ -2,11 +2,10 @@
 catalog.jsonl
 done.jsonl
 usage.jsonl
-entries/
+/entries/          ← 只挡根级工作目录（锚定写法）
 __pycache__/
 *.pyc
 .DS_Store
 !content/
 !content/entries/
 !content/entries/**
-!index.html
