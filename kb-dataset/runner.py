@@ -125,7 +125,7 @@ async def _one(s, cfg, dry, refs):
                             **usage}, ensure_ascii=False) + "\n")
     if not dry:
         c["summary"] = (c["summary"] + f"\n- {c['title']}："
-                        + (entry.get("definition", "")[:60]) + "\n")[-3000:]
+                        + ((entry.get("definition") or "")[:60]) + "\n")[-3000:]
     return c["id"]
 
 async def one(s, cfg, sem, dry, refs):
