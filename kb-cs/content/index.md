@@ -1,4 +1,4 @@
-# 计算机科学百科（723 条）
+# 计算机科学百科（725 条）
 
 
 ## 算法与数据结构/算法基础
@@ -158,7 +158,6 @@
 | 扩展欧几里得·深入原理 | [打开](entries/alg-345.md) |
 | 中国剩余定理·工程实现 | [打开](entries/alg-352.md) |
 | 中国剩余定理·应用场景 | [打开](entries/alg-354.md) |
-| rioorLrtjezqhTmp | [打开](entries/rioorLrtjezqhTmp.md) |
 | 快速幂·工程实现 | [打开](entries/alg-358.md) |
 | 快速幂·横向对比 | [打开](entries/alg-359.md) |
 | 快速幂·应用场景 | [打开](entries/alg-360.md) |
@@ -234,7 +233,6 @@
 | 乐观并发控制·历史源流 | [打开](entries/sys-110.md) |
 | 乐观并发控制·横向对比 | [打开](entries/sys-113.md) |
 | 无锁数据结构·历史源流 | [打开](entries/sys-116.md) |
-| zfrIDsOdEIgoVrZZ | [打开](entries/zfrIDsOdEIgoVrZZ.md) |
 | 无锁数据结构·应用场景 | [打开](entries/sys-120.md) |
 | 线程池·横向对比 | [打开](entries/sys-125.md) |
 | 协程 | [打开](entries/sys-127.md) |
@@ -325,6 +323,7 @@
 | 词法分析·应用场景 | [打开](entries/sys-354.md) |
 | 语法分析 | [打开](entries/sys-355.md) |
 | 语法分析·应用场景 | [打开](entries/sys-360.md) |
+| 文法歧义 | [打开](entries/sys-367.md) |
 
 ## 网络/传输层
 
@@ -386,6 +385,8 @@
 | 传输控制协议（TCP） | [打开](entries/tcp.md) |
 | 传输控制协议（TCP） | [打开](entries/tcp.md) |
 | TCP拥塞控制 | [打开](entries/tcp-congestion-control.md) |
+| TCP拥塞控制 | [打开](entries/cs.tcp.congestion_control.md) |
+| TCP 拥塞控制 | [打开](entries/cgscAeGaULkgqYXt.md) |
 
 ## 网络/应用层
 
@@ -1014,6 +1015,7 @@
 | LL与LR分析·横向对比 | [打开](entries/sys-365.md) |
 | LL与LR分析·应用场景 | [打开](entries/sys-366.md) |
 | 文法歧义·工程实现 | [打开](entries/sys-370.md) |
+| 中间代码 | [打开](entries/sys-373.md) |
 
 ## 编译原理/语法分析
 
