@@ -19,3 +19,7 @@ python validate.py
 章数达标（books×100）；每章 800–1200 字；伏笔登记 100% 覆盖；validate 100% 通过。
 ## 注意
 连续性依赖 SUMMARY，建议 `CONCURRENCY=4` 以下，或 `--limit 100` 按卷分批跑。
+
+## 产物阅读
+
+已生成的条目：[content/index.html](content/index.html)（双击式阅读页）

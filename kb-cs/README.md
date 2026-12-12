@@ -31,3 +31,7 @@ python validate.py
 ## 提速旋钮
 
 `CONCURRENCY`（受 RPM/TPM 限制）、`MAX_TOKENS`、把 SPEC 里字数要求调高、前文摘要窗口加大（runner 里 `[-3000:]`）。
+
+## 产物阅读
+
+已生成的条目：[content/index.html](content/index.html)（双击式阅读页）

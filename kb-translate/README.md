@@ -17,3 +17,7 @@ python validate.py
 双向：把 catalog 复制一份加 `direction` 字段（zh2en / en2zh），runner 通用。
 ## 验收线
 chunk 覆盖 100%；译文 ≥ 原文 90%；glossary ≥10；回译说明 ≥200 字。
+
+## 产物阅读
+
+已生成的条目：[content/index.html](content/index.html)（双击式阅读页）
